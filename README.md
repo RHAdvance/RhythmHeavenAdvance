@@ -16,7 +16,7 @@ Feel free to join our [Discord server](https://discord.gg/8PET8w8PU8) if you hav
 ### Requirements
 
 - A legally obtained ROM of *Rhythm Tengoku* **(Rev 0)** with CRC32 checksum: `349D7025`
-     - If you don't have one, you can use [this patch first](https://cdn.discordapp.com/attachments/1054136869153153094/1489959547396296734/Rhythm_Tengoku_Rev._1_to_Rev._0.bps?ex=6b120436&is=6b10b2b6&hm=642d3fdbc0ce7c569813a55d42ddb442c0950aa0f590ebae92ba6e27b02e7a3e&) to downgrade your Rev 1 ROM to a Rev 0 one, follow the same instructions as patching the project but with this patch before
+     - If you don't have one, you can use [this patch first](https://github.com/RHAdvance/RhythmHeavenAdvance/releases/download/1.0.0/Rhythm.Tengoku.Rev.1.to.Rev.0.bps) to downgrade your Rev 1 ROM to a Rev 0 one, follow the same instructions as patching the project but with this patch before
 - A ROM patcher tool (recommended: [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/))
 
 ### Steps
