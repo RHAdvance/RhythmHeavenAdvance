@@ -75,7 +75,7 @@ const char D_08069bd4[] = "T. Fujii";
 
 const char D_08069bdc[] = "\0023" "Singers";
 
-const char D_08069be4[] = "Ami Tokito";
+const char D_08069be4[] = "aMI TOKITO";
 
 const char D_08069bf0[] = "Soshi Tanaka";
 

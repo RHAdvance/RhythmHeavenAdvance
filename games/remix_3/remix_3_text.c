@@ -23,7 +23,7 @@ const char D_0806a0d4[] =
     "\x05\x31" "\x01\x35" "　♪　Honey Sweet Angel of Love";
 
 const char D_0806a0fc[] =
-    "\x05\x31" "\x01\x35" "　Vocals:　　Ami Tokito";
+    "\x05\x31" "\x01\x35" "　Vocals:　　aMI TOKITO";
 
 const char D_0806a0fd[] =
     "\x05\x31" "\x01\x35" "　Vocals:　　Bellajenna";

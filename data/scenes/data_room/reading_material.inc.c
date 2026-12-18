@@ -359,7 +359,7 @@ struct ReadingMaterial reading_material_table[TOTAL_READING_MATERIALS] = {
         /* BODY ----------------------------------------------------------- */
             "TheÅôBon Odori\n"
             "\n"
-            "Vocals: Ami Tokito\n"
+            "Vocals: aMI TOKITO\n"
             "Lyrics / Music: TsunkuÅâ\n"
             "Arrangement: Koichi Yuasa (TheÅôBon Odori) /\n"
             "Kaoru Okubo (TheÅôBon Dance)\n"
@@ -433,7 +433,7 @@ struct ReadingMaterial reading_material_table[TOTAL_READING_MATERIALS] = {
             "Honey Sweet Angel of Love\n"
             "\n"
             "English Vocals: Bellajenna\n"
-            "Japanese Vocals: Ami Tokito\n"
+            "Japanese Vocals: aMI TOKITO\n"
             "Lyrics / Music: TsunkuÅâ\n"
             "Arrangement: Hideyuki \"Daichi\" Suzuki\n"
             "Translation: castIeRook, Mizuka Lover\n"
